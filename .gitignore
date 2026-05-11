@@ -1,0 +1,25 @@
+# Personal data — never commit
+*.html
+*.parquet
+*.csv
+*.npy
+raw_export/
+photos/
+voice_messages/
+round_video_messages/
+stickers/
+video_files/
+css/
+images/
+js/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+.vscode/
